@@ -1,0 +1,22 @@
+customer_id,name,city,signup_date,age
+1,Asha Patel,Austin,2024-01-24,35
+2,Mateo Ruiz,,2024-04-05,65
+3,Lina Chen,Austin,2024-11-24,75
+4,Noah Brooks,Austin,2024-02-30,20
+5,Maya Shah,Austin,2024-02-07,32
+6,Asha Patel,Austin,2024-09-07,unknown
+7,Mateo Ruiz,Denver,2024-04-15,55
+8,Lina Chen,Seattle,2024-01-25,-12
+9,Noah Brooks,Boston,2024-12-14,39
+10,Maya Shah,Seattle,2024-03-07,79
+11,Asha Patel,Seattle,2024-02-03,42
+12,Mateo Ruiz,Austin,2024-06-28,40
+13,Lina Chen,Seattle,2024-01-24,47
+14,Noah Brooks,Austin,2024-07-03,53
+15,Maya Shah,Seattle,2024-11-20,74
+16,Asha Patel,Seattle,2024-10-07,63
+17,Mateo Ruiz,Austin,2024-01-22,32
+18,Lina Chen,Seattle,2024-02-28,32
+19,Noah Brooks,Austin,2024-07-09,47
+20,Maya Shah,Seattle,2024-03-12,40
+1,Asha Patel,Austin,2024-01-24,35
