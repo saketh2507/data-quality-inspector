@@ -130,12 +130,29 @@ To regenerate the synthetic samples:
 
 ## Screenshots
 
-Actual screenshots have not been added. Suggested captures
+<img src="docs/screenshots/dashboard.png" alt="Data Quality Inspector dashboard" width="800">
 
-- Dashboard and recent processing activity
-- Uploaded sample with profiling and validation findings
-- Cleaning configuration and before-and-after results
-- Download controls and saved history details
+*Dashboard showing processing totals and recent activity.*
+
+<img src="docs/screenshots/profiling.png" alt="Dataset profiling view" width="800">
+
+*Profiling summarizes dataset dimensions, missing values, duplicates and column statistics.*
+
+<img src="docs/screenshots/validation.png" alt="Dataset validation findings" width="800">
+
+*Validation presents errors and warnings for review before cleaning.*
+
+<img src="docs/screenshots/cleaning-configuration.png" alt="Cleaning configuration controls" width="800">
+
+*Cleaning rules are configured explicitly before running the workflow.*
+
+<img src="docs/screenshots/cleaning-results.png" alt="Cleaning results and quality comparison" width="800">
+
+*Results show the before-and-after comparison and cleaning outcomes.*
+
+<img src="docs/screenshots/processing-history.png" alt="Saved processing history" width="800">
+
+*History lists saved processing runs and their metadata.*
 
 ## Project structure
 
